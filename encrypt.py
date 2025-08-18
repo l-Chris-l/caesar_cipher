@@ -6,7 +6,7 @@ def encrypt(message, shift):
             encrypted_message += letter
         else:
             index = alphabet.find(letter.lower())
-            index += shift % 26
+            index = (index + shift) % 26
             shifted_letter = alphabet[index]
             if letter.isupper():
                 shifted_letter = shifted_letter.upper()
